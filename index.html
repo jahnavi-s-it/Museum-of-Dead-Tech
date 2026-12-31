@@ -1,0 +1,772 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#130c10">
+
+  <meta name="description" content="Explore the Museum of Dead Tech, an interactive digital archive of forgotten technology.">
+
+  <title>Museum of Dead Tech | An Archive of Forgotten Technology</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+  <!-- =====================================
+       NAVIGATION
+  ====================================== -->
+
+  <nav id="nav">
+
+    <a href="#top" class="logo">
+
+      <span class="logo-mark">M</span>
+
+      <span>
+        Museum of<br>
+        <b>Dead Tech.</b>
+      </span>
+
+    </a>
+
+
+    <div class="nav-links">
+
+      <a href="#archive">Archive</a>
+
+      <a href="#timeline">Timeline</a>
+
+      <a href="#quiz">The challenge</a>
+
+      <a href="#compare">Then & Now</a>
+
+      <a href="#wall">Memory wall</a>
+
+      <a href="#about">About</a>
+
+    </div>
+
+
+    <a href="#wall" class="nav-visit">
+      Leave a memory ↗
+    </a>
+
+  </nav>
+
+  <div class="rotating-disc" aria-hidden="true">
+    <div class="disc-hub"></div>
+    <span class="disc-stamp">MUSEUM ARCHIVE • 2026</span>
+  </div>
+
+
+
+  <!-- =====================================
+       SCREEN 1: HERO
+  ====================================== -->
+
+  <header id="top" class="screen">
+
+    <canvas id="silk" aria-hidden="true"></canvas>
+
+    <canvas id="dust" aria-hidden="true"></canvas>
+
+    <div class="hero-shade"></div>
+
+
+    <div class="hero-content">
+
+
+      <!-- HERO TEXT -->
+
+      <div class="hero-copy">
+
+        <p class="eyebrow">
+          <span></span>
+          THE ARCHIVE OF FORGOTTEN INNOVATION
+        </p>
+
+
+        <h1>
+          Museum of<br>
+          <em>Dead Tech.</em>
+        </h1>
+
+
+        <div class="hero-rule">
+          <span></span>
+          ✦
+          <span></span>
+        </div>
+
+
+        <p class="hero-description">
+          Every innovation has a story.
+          Every forgotten device has a legacy.
+        </p>
+
+
+        <div class="hero-actions">
+
+          <a href="#archive" class="btn primary">
+            Explore the archive
+            <span>↗</span>
+          </a>
+
+          <a href="#timeline" class="btn secondary">
+            Discover the timeline
+            <span>→</span>
+          </a>
+
+        </div>
+
+
+        <div class="hero-footnote">
+
+          <span>EST. 2026</span>
+
+          <span>A DIGITAL MUSEUM OF TECHNOLOGY</span>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- FEATURED ARTIFACT -->
+
+      <div class="hero-display">
+
+        <div class="display-light"></div>
+
+
+        <div class="hero-object-frame">
+
+          <img
+            id="heroImage"
+            alt="Featured historical technology exhibit"
+          >
+
+          <span class="object-number">
+            01 / 08
+          </span>
+
+        </div>
+
+
+        <div class="hero-object-label">
+
+          <span>FEATURED ARTIFACT</span>
+
+          <h3>Forgotten, not forgotten.</h3>
+
+          <p>
+            A glimpse into yesterday's future.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- SCROLL HINT -->
+
+    <a href="#archive" class="scroll-cue">
+
+      <span>EXPLORE THE MUSEUM</span>
+
+      <i></i>
+
+    </a>
+
+
+    <div class="hero-corner">
+      VOL. 01 — THE DIGITAL AGE
+    </div>
+
+
+  </header>
+
+
+
+
+  <main>
+
+
+    <!-- =====================================
+         SCREEN 2: ARCHIVE
+    ====================================== -->
+
+    <section id="archive" class="archive-section screen">
+
+
+      <div class="section-heading">
+
+        <div>
+
+          <p class="section-kicker">
+            01 / THE COLLECTION
+          </p>
+
+          <h2>
+            Objects of <em>another era.</em>
+          </h2>
+
+          <p class="section-description">
+
+            Once revolutionary. Now remembered.
+
+            Explore the machines that shaped our everyday lives.
+
+          </p>
+
+        </div>
+
+
+        <div class="exhibit-count">
+
+          <strong data-count="8">00</strong>
+
+          <span>
+            EXHIBITS<br>
+            ON DISPLAY
+          </span>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- SEARCH AND FILTERS -->
+
+      <div class="archive-toolbar">
+
+
+        <label class="search-box">
+
+          <span>⌕</span>
+
+          <input
+            id="search"
+            type="search"
+            placeholder="Search the collection..."
+            aria-label="Search exhibits"
+          >
+
+        </label>
+
+
+        <select id="cat" aria-label="Filter by category">
+
+          <option value="">All categories</option>
+
+        </select>
+
+
+        <select id="sort" aria-label="Sort exhibits">
+
+          <option value="old">Earliest first</option>
+
+          <option value="new">Latest first</option>
+
+          <option value="az">A to Z</option>
+
+        </select>
+
+
+      </div>
+
+
+
+      <div class="collection-label">
+
+        <span>THE PERMANENT COLLECTION</span>
+
+        <span>
+          SELECT AN ARTIFACT TO DISCOVER ITS STORY ↘
+        </span>
+
+      </div>
+
+
+
+      <!-- JAVASCRIPT GENERATES EXHIBITS HERE -->
+
+      <div id="grid" class="exhibit-grid"></div>
+
+
+
+      <p class="archive-bottom-note">
+
+        MORE THAN MACHINES. THESE ARE FRAGMENTS OF OUR HISTORY.
+
+      </p>
+
+
+    </section>
+
+
+
+
+    <!-- =====================================
+         SCREEN 3: TIMELINE
+    ====================================== -->
+
+    <section id="timeline" class="timeline-section screen">
+
+
+      <div class="center-heading">
+
+        <p class="section-kicker">
+          02 / THROUGH THE DECADES
+        </p>
+
+        <h2>
+          A journey through <em>time.</em>
+        </h2>
+
+        <p>
+          Technology never stands still. Neither does history.
+        </p>
+
+      </div>
+
+
+
+      <!-- DECADE FILTERS -->
+
+      <div id="decades" class="decade-filters"></div>
+
+
+
+      <!-- TIMELINE EVENTS -->
+
+      <div class="timeline-track">
+
+        <div class="timeline-line"></div>
+
+        <div id="line" class="timeline-events"></div>
+
+      </div>
+
+
+
+      <p class="timeline-caption">
+
+        SELECT A YEAR TO OPEN ITS EXHIBIT
+
+      </p>
+
+
+    </section>
+
+
+
+
+    <!-- =====================================
+         SCREEN 4: GUESS THE GADGET
+    ====================================== -->
+
+    <section id="quiz" class="quiz-section screen">
+
+
+      <div class="quiz-intro">
+
+        <p class="section-kicker">
+          03 / TEST YOUR MEMORY
+        </p>
+
+        <h2>
+          Guess the <em>gadget.</em>
+        </h2>
+
+        <p>
+          Some technology is easy to recognise.
+          Some has been forgotten.
+        </p>
+
+      </div>
+
+
+
+      <!-- QUIZ GENERATED BY JAVASCRIPT -->
+
+      <div
+        id="game"
+        class="game-panel"
+        aria-live="polite"
+      ></div>
+
+
+    </section>
+
+
+
+
+    <!-- =====================================
+         SCREEN 5: THEN AND NOW
+    ====================================== -->
+
+    <section id="compare" class="compare-section screen">
+
+
+      <div class="center-heading">
+
+        <p class="section-kicker">
+          04 / THE EVOLUTION
+        </p>
+
+        <h2>
+          Then <em>meets now.</em>
+        </h2>
+
+        <p>
+          One generation's innovation becomes
+          the next generation's memory.
+        </p>
+
+      </div>
+
+
+
+      <!-- COMPARISON OPTIONS -->
+
+      <div
+        id="pairs"
+        class="comparison-choices"
+      ></div>
+
+
+
+      <!-- COMPARISON DISPLAY -->
+
+      <div class="comparison-display">
+
+
+        <div
+          class="comparison-side old-side"
+          id="then"
+        >
+
+          <span class="comparison-label">
+            THEN
+          </span>
+
+        </div>
+
+
+
+        <div
+          class="comparison-side new-side"
+          id="now"
+        >
+
+          <span class="comparison-label">
+            NOW
+          </span>
+
+        </div>
+
+
+
+        <div class="comparison-divider">
+          ↔
+        </div>
+
+
+      </div>
+
+
+
+      <!-- SLIDER -->
+
+      <div class="slider-control">
+
+        <span>THEN</span>
+
+        <input
+          id="slide"
+          type="range"
+          min="0"
+          max="100"
+          value="50"
+          aria-label="Compare old and modern technology"
+        >
+
+        <span>NOW</span>
+
+      </div>
+
+
+
+      <p class="comparison-hint">
+
+        MOVE THE SLIDER TO REVEAL THE EVOLUTION
+
+      </p>
+
+
+    </section>
+
+
+
+
+    <!-- =====================================
+         SCREEN 6: MEMORY WALL
+    ====================================== -->
+
+    <section id="wall" class="memory-section screen">
+
+
+      <div class="memory-heading">
+
+        <p class="section-kicker">
+          05 / PERSONAL ARCHIVES
+        </p>
+
+        <h2>
+          Some things are never
+          <em>obsolete.</em>
+        </h2>
+
+        <p>
+
+          A device may disappear from the shelves,
+
+          but the memories it created remain.
+
+        </p>
+
+      </div>
+
+
+
+
+      <div class="memory-layout">
+
+
+
+        <!-- MEMORY FORM -->
+
+        <form id="form" class="memory-form">
+
+
+          <span class="form-label">
+
+            CONTRIBUTE TO THE ARCHIVE
+
+          </span>
+
+
+          <h3>
+            Leave your <em>memory.</em>
+          </h3>
+
+
+
+          <label for="name">
+            YOUR NAME
+          </label>
+
+
+          <input
+            id="name"
+            maxlength="30"
+            placeholder="How should we remember you?"
+            required
+          >
+
+
+
+          <label for="memory">
+            YOUR MEMORY
+          </label>
+
+
+          <textarea
+            id="memory"
+            maxlength="200"
+            placeholder="Tell us about the technology you grew up with..."
+            required
+          ></textarea>
+
+
+
+          <div class="form-bottom">
+
+            <small id="chars">
+              0 / 200
+            </small>
+
+
+            <button
+              class="btn primary"
+              type="submit"
+            >
+
+              Pin my memory ↗
+
+            </button>
+
+          </div>
+
+
+
+          <p class="privacy-note">
+
+            Memories are currently saved in this browser only.
+
+          </p>
+
+
+        </form>
+
+
+
+
+        <!-- VISITORS' NOTES -->
+
+        <div class="memory-gallery">
+
+
+          <div class="memory-gallery-heading">
+
+            <span>VISITORS' NOTES</span>
+
+            <span>RECENT MEMORIES ↘</span>
+
+          </div>
+
+
+
+          <div
+            id="notes"
+            class="notes-grid"
+          ></div>
+
+
+        </div>
+
+
+
+      </div>
+
+
+    </section>
+
+
+
+
+  </main>
+
+
+
+
+  <!-- =====================================
+       SCREEN 7: ABOUT / FOOTER
+  ====================================== -->
+
+  <footer id="about" class="screen">
+
+
+    <div class="footer-top">
+
+
+      <div>
+
+        <p class="section-kicker">
+          THE END OF AN ERA?
+        </p>
+
+
+        <h2>
+
+          Technology moves forward.<br>
+
+          <em>Memories remain.</em>
+
+        </h2>
+
+      </div>
+
+
+
+      <a href="#top" class="back-top">
+
+        BACK TO THE BEGINNING ↑
+
+      </a>
+
+
+    </div>
+
+
+
+
+    <div class="footer-bottom">
+
+
+      <a href="#top" class="footer-logo">
+
+        MUSEUM OF DEAD TECH.
+
+      </a>
+
+
+
+      <p>
+
+        A digital archive of yesterday's tomorrow.
+
+      </p>
+
+
+
+      <span>
+
+        © 2026 MUSEUM OF DEAD TECH
+
+      </span>
+
+
+    </div>
+
+
+  </footer>
+
+
+
+
+  <!-- =====================================
+       EXHIBIT DETAIL MODAL
+  ====================================== -->
+
+  <dialog id="modal"></dialog>
+
+
+
+
+  <!-- JAVASCRIPT -->
+
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
