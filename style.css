@@ -779,7 +779,7 @@ header {
 
 .timeline-track {
   position: relative;
-  overflow-x\u003aauto;
+  overflow-x:auto;
   padding: 10px 0 30px;
   scrollbar-color: var(--gold) #21141a;
   scrollbar-width: thin;
@@ -1512,7 +1512,7 @@ dialog::backdrop {
   .nav-links {
     order: 3;
     width: 100%;
-    overflow-x\u003aauto;
+    overflow-x:auto;
     padding: 7px 0;
   }
 
