@@ -30,7 +30,7 @@ body {
   font-family: "DM Sans", sans-serif;
   font-size: 15px;
   line-height: 1.7;
-  overflow-x: hidden;
+  height: 100svh; overflow: hidden;
 }
 
 body::selection {
@@ -779,7 +779,7 @@ header {
 
 .timeline-track {
   position: relative;
-  overflow-x: auto;
+  overflow-x:auto;
   padding: 10px 0 30px;
   scrollbar-color: var(--gold) #21141a;
   scrollbar-width: thin;
@@ -1512,7 +1512,7 @@ dialog::backdrop {
   .nav-links {
     order: 3;
     width: 100%;
-    overflow-x: auto;
+    overflow-x:auto;
     padding: 7px 0;
   }
 
@@ -1766,10 +1766,7 @@ dialog::backdrop {
    MULTI-SCREEN NAVIGATION
 ================================= */
 
-body {
-  height: 100svh;
-  overflow: hidden;
-}
+
 
 .screen {
   display: none;
