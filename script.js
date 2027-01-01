@@ -400,12 +400,54 @@ function openExhibit(index) {
     </div>
   `;
 
+  // Remember which exhibit is on screen so keyboard navigation can cycle.
+  modal.dataset.currentIndex = String(index);
+
   if (!modal.open) {
     modal.showModal();
   }
 
   modal.scrollTop = 0;
 }
+
+
+// ==========================================
+// 5.1 MODAL KEYBOARD NAVIGATION
+// ==========================================
+
+// ArrowLeft / ArrowRight move between exhibits while the detail modal is
+// open. They are ignored when the modal is closed and when focus is inside
+// a form field, so the bindings never affect other screens.
+document.addEventListener("keydown", event => {
+
+  if (!modal.open) return;
+
+  if (event.defaultPrevented) return;
+
+  const target = event.target;
+
+  const isFormField =
+    target instanceof HTMLElement &&
+    (target.tagName === "INPUT" ||
+      target.tagName === "TEXTAREA" ||
+      target.tagName === "SELECT" ||
+      target.isContentEditable);
+
+  if (isFormField) return;
+
+  const current = Number(modal.dataset.currentIndex);
+
+  if (!Number.isInteger(current)) return;
+
+  if (event.key === "ArrowRight") {
+    openExhibit((current + 1) % items.length);
+    event.preventDefault();
+  } else if (event.key === "ArrowLeft") {
+    openExhibit((current - 1 + items.length) % items.length);
+    event.preventDefault();
+  }
+
+});
 
 
 // ==========================================
